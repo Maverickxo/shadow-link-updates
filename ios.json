@@ -2,11 +2,12 @@
   "schema_version": 1,
   "enabled": true,
   "version": "1.0",
-  "build": 601,
+  "build": 602,
   "title": "Shadow Link 1.0",
   "changelog": [
-    "обновление статистики пользователя"
+    "ВК отключил анонимный вход в звонки. Используйте вход через аккаунт в qWDTT",
+    "В профиле сервера выбрать «Авторизация VK → Через VK-аккаунт»."
   ],
   "download_url": "https://ipastore.duckdns.org/?app=com.vkturnproxy.app",
-  "published_at": "2026-12-01T07:20:36Z"
+  "published_at": "2026-12-02T17:40:53Z"
 }
