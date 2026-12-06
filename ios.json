@@ -1,1 +1,12 @@
-{"schema_version":1,"enabled":true,"version":"1.0","build":645,"title":"Shadow Link 1.0","changelog":["Добавлено обновление оттяжкой вниз на динамических экранах: пользователи и устройства VPS, серверные хеши, «Мой VK», вход VK, подписки, список VPS, диагностика, маршрут и сетевые обращения."],"download_url":"https://ipastore.duckdns.org/?app=com.vkturnproxy.app","published_at":"2026-12-06T10:44:39Z"}
+{
+  "schema_version": 1,
+  "enabled": true,
+  "version": "1.0",
+  "build": 646,
+  "title": "Shadow Link 1.0",
+  "changelog": [
+    "Доступна новая версия Shadow Link."
+  ],
+  "download_url": "https://ipastore.duckdns.org/?app=com.vkturnproxy.app",
+  "published_at": "2026-12-06T13:36:46Z"
+}
