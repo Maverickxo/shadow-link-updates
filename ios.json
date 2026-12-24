@@ -2,11 +2,11 @@
   "schema_version": 1,
   "enabled": true,
   "version": "1.0.2",
-  "build": 803,
+  "build": 805,
   "title": "Shadow Link 1.0.2",
   "changelog": [
     "Доступна новая версия Shadow Link."
   ],
   "download_url": "https://ipastore.duckdns.org/?app=com.vkturnproxy.app",
-  "published_at": "2026-12-24T20:50:24Z"
+  "published_at": "2026-12-24T21:32:43Z"
 }
